@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5434/tuneflow_db
+    username: tuneflow_user
+    password: tuneflow_password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+minio:
+  url: http://localhost:9002
+  access-key: minio_admin
+  secret-key: minio_password
+  bucket: tuneflow-media
+
+server:
+  port: 8080
